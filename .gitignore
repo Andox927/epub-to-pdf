@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.whl
+*.manifest
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env/
+
+# Build/dist
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# PDFs and outputs
+*.pdf
+
+# EPUB extraction temp
+/tmp/
